@@ -5,5 +5,6 @@
 | DataFrame.index | |
 | DataFrame.columns | |
 | DataFrame.values | |
+| DataFrame.T | |
 | DataFrame.describe() | |
 | Series.value_counts | Daru::Maths::Statistics::Vector#value_counts |
