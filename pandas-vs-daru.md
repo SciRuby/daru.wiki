@@ -1,12 +1,12 @@
 | pandas  | daru |
 | ------------- | ------------- |
 | pd.read_csv()  | Daru::DataFrame.from_csv  |
-| DataFrame.head()  | DataFrame.head  |
-| DataFrame.index | |
-| DataFrame.columns | |
+| DataFrame.head()  | DataFrame#head  |
+| DataFrame.index | DataFrame#index|
+| DataFrame.columns | DataFrame#vectors |
 | DataFrame.values | |
-| DataFrame.T | |
-| DataFrame.describe() | |
+| DataFrame.T | DataFrame#transpose |
+| DataFrame.describe() | DataFrame#describe |
 | DataFrame.sort_index() | |
-| Series.value_counts() | Daru::Maths::Statistics::Vector#value_counts |
+| Series.value_counts() | Daru::Vector#value_counts |
 | Series.isnull() | |
