@@ -9,3 +9,4 @@
 | DataFrame.describe() | |
 | DataFrame.sort_index() | |
 | Series.value_counts() | Daru::Maths::Statistics::Vector#value_counts |
+| Series.isnull() | |
