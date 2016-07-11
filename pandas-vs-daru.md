@@ -1,3 +1,5 @@
+# Methods
+
 | pandas  | daru |
 | ------------- | ------------- |
 | pd.read_csv()  | Daru::DataFrame.from_csv  |
@@ -10,3 +12,7 @@
 | DataFrame.sort_index() | |
 | Series.value_counts() | Daru::Vector#value_counts |
 | Series.isnull() | |
+
+# API usage
+
+## Creating a DataFrame
