@@ -1,3 +1,6 @@
+see also
+- [Comparison with R / R libraries](http://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html)
+
 # Methods
 
 | pandas  | daru |
