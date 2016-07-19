@@ -1,6 +1,14 @@
 see also
 - [Comparison with R / R libraries](http://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html)
 
+# Querying, Filtering, Sampling
+
+| pandas  | daru |
+| ------------- | ------------- |
+| df.shape | df.shape |
+| df.head | df.head |
+| df.iloc[:9] | ? |
+
 # Methods
 
 | pandas  | daru |
