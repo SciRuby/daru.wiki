@@ -8,6 +8,8 @@ see also
 | df.shape | df.shape |
 | df.head | df.head |
 | df.iloc[:9] | ? |
+| df.query('col1 == 1 & col2 == 1') | ? |
+
 
 # Methods
 
