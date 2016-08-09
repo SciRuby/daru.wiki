@@ -7,8 +7,8 @@ see also
 | ------------- | ------------- |
 | df.shape | df.shape |
 | df.head | df.head |
-| df.iloc[:9] | ? |
-| df.query('col1 == 1 & col2 == 1') | ? |
+| df.iloc[:9] |  |
+| df.query('col1 == 1 & col2 == 1') |  |
 
 
 # Methods
@@ -25,6 +25,7 @@ see also
 | DataFrame.sort_index() | |
 | Series.value_counts() | Daru::Vector#value_counts |
 | Series.isnull() | |
+| Index.isin | |
 
 # API usage
 
