@@ -7,7 +7,7 @@ see also
 | ------------- | ------------- |
 | pandas.Series | Daru::Vector |
 | pandas.DataFrame | Daru::DataFrame |
-| pandas.Categorical | nil |
+| pandas.Categorical |  |
 
 # Querying, Filtering, Sampling
 
