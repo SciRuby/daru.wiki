@@ -1,6 +1,14 @@
 see also
 - [Comparison with R / R libraries](http://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html)
 
+# Types
+
+| pandas  | daru |
+| ------------- | ------------- |
+| pandas.Series | Daru::Vector |
+| pandas.DataFrame | Daru::DataFrame |
+| pandas.Categorical | nil |
+
 # Querying, Filtering, Sampling
 
 | pandas  | daru |
