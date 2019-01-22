@@ -1,0 +1,3 @@
+Daru (Data Analysis in RUby) is a library for analysis, manipulation and visualization of data. [daru-view](https://github.com/SciRuby/daru-view) is for easy and interactive plotting in web application & IRuby notebook. It can work in frameworks like Rails, Sinatra, Nanoc and hopefully in others too.
+
+Go through [daru-view/README.md](https://github.com/SciRuby/daru-view/blob/master/README.md) for mor details.
