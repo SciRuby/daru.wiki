@@ -213,3 +213,19 @@ Benchmarking function:  pandas_sort
 	Testing with a dataframe of size:  100000000
 	Result (seconds):  43.03127763799966487568
 
+## Pandas - Create DataFrame 
+
+	Creating dataframe of size:  100
+	Result (seconds):  0.00021427773819996220
+	Creating dataframe of size:  1000
+	Result (seconds):  0.00020970309380008984
+	Creating dataframe of size:  10000
+	Result (seconds):  0.00021675117500126361
+	Creating dataframe of size:  100000
+	Result (seconds):  0.00021533839099902252
+	Creating dataframe of size:  1000000
+	Result (seconds):  0.00026724909999757072
+	Creating dataframe of size:  10000000
+	Result (seconds):  0.00028099869996367488
+	Creating dataframe of size:  100000000
+	Result (seconds):  0.00445340500118618365
