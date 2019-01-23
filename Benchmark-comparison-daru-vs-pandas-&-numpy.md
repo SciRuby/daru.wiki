@@ -1,7 +1,7 @@
 
 DataFrame size = (10 ** n , 2). Means 2 columns and 10 ** n rows , where n is 2,3,4,5, 6, 7, 8
 
-## Pandas and Numpy - mean of the one Pandas
+## Pandas and Numpy - mean of the one column
 
 Benchmarking function:  pandas_mean
 
@@ -36,7 +36,7 @@ Benchmarking function:  numpy_mean
 	Result (seconds):  0.01232307760001276689
 	Testing with a dataframe of size:  100000000
  
-## Pandas and Numpy - median of the one Pandas
+## Pandas and Numpy - median of the one column
 
 Benchmarking function:  pandas_median
 
@@ -70,3 +70,40 @@ Benchmarking function:  numpy_median
 	Result (seconds):  0.13133820641999591206
 	Testing with a dataframe of size:  100000000
 	Result (seconds):  1.21390682299988839077
+
+## Pandas and Numpy - Product of the one column elements
+
+Benchmarking function:  pandas_prod
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00004491761369999949
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00004912122980003915
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00008044129299923952
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00036101352399964525
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.00347382971000115498
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.03563231970001652649
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  0.37846179100051813293
+Benchmarking function:  numpy_prod
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00005671319829998538
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00005507186369995907
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00008253360099934071
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00040807778600083112
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.00371396845999697692
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.03488254110006892145
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  0.35792863000006036600
+
+
