@@ -375,3 +375,5 @@ Benchmarking function:  pandas_sort
 # Note:
 
 - `shekhar-dev` branch is used for Python Numpy and Pandas Benchmark : https://github.com/Shekharrajak/Fast-Pandas/tree/shekhar_dev
+
+- daru benchmarking : https://github.com/SciRuby/daru/pull/484
