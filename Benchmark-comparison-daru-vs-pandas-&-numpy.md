@@ -17,7 +17,9 @@ Method on DataFrame Vector (Vector access and apply method): **Mean**
  | 10 ** 5 | 0.000021046000 | 
  | 10 ** 6 | 0.000025289000 | 
  | 10 ** 7 | 0.000025572001 | 
-Method on DataFrame Vector (Vector access and apply method): **mode**
+
+Method on DataFrame Vector (Vector access and apply method): **mode**4
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000126714000 | 
@@ -26,7 +28,9 @@ Method on DataFrame Vector (Vector access and apply method): **mode**
  | 10 ** 5 | 0.000103597999 | 
  | 10 ** 6 | 0.000232798000 | 
  | 10 ** 7 | 0.000129812999 | 
+
 Method on DataFrame Vector (Vector access and apply method): **median**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000033779001 | 
@@ -35,7 +39,9 @@ Method on DataFrame Vector (Vector access and apply method): **median**
  | 10 ** 5 | 0.000055222999 | 
  | 10 ** 6 | 0.000039472001 | 
  | 10 ** 7 | 0.000074778000 | 
+
 Method on DataFrame Vector (Vector access and apply method): **sum**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000007246999 | 
@@ -44,7 +50,9 @@ Method on DataFrame Vector (Vector access and apply method): **sum**
  | 10 ** 5 | 0.000007426001 | 
  | 10 ** 6 | 0.000008613000 | 
  | 10 ** 7 | 0.000008199000 | 
+
 Method on DataFrame Vector (Vector access and apply method): **product**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000006659000 | 
@@ -53,7 +61,9 @@ Method on DataFrame Vector (Vector access and apply method): **product**
  | 10 ** 5 | 0.000006294000 | 
  | 10 ** 6 | 0.000006594000 | 
  | 10 ** 7 | 0.000006984999 | 
+
 Method on DataFrame Vector (Vector access and apply method): **median_absolute_deviation**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000091006001 | 
@@ -62,7 +72,9 @@ Method on DataFrame Vector (Vector access and apply method): **median_absolute_d
  | 10 ** 5 | 0.000057514000 | 
  | 10 ** 6 | 0.000118133001 | 
  | 10 ** 7 | 0.000101131000 | 
+
 Method on DataFrame Vector (Vector access and apply method): **sum_of_squared_deviation**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000032157001 | 
@@ -71,7 +83,9 @@ Method on DataFrame Vector (Vector access and apply method): **sum_of_squared_de
  | 10 ** 5 | 0.000010738999 | 
  | 10 ** 6 | 0.000063550000 | 
  | 10 ** 7 | 0.000012902001 | 
+
 Method on DataFrame Vector (Vector access and apply method): **average_deviation_populationa**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000061643001 | 
@@ -80,7 +94,9 @@ Method on DataFrame Vector (Vector access and apply method): **average_deviation
  | 10 ** 5 | 0.000029449999 | 
  | 10 ** 6 | 0.000032292000 | 
  | 10 ** 7 | 0.000067935001 | 
+
 Method on DataFrame Vector (Vector access and apply method): **create df real time**
+
  | Number of rows | Real Time | 
  |------------|------------| 
  | 10 ** 2 | 0.000302005999 | 
