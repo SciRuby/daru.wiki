@@ -229,3 +229,7 @@ Benchmarking function:  pandas_sort
 	Result (seconds):  0.00028099869996367488
 	Creating dataframe of size:  100000000
 	Result (seconds):  0.00445340500118618365
+
+# Note:
+
+- `shekhar-dev` branch is used for Python Numpy and Pandas Benchmark
