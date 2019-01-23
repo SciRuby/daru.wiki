@@ -215,6 +215,17 @@ Benchmarking function:  numpy_median
 
 ## Pandas and Numpy - Product of the one column elements
 
+ | Number of rows   | pandas_prod avg time   | numpy_prod avg time   | 
+ |------------|------------|------------| 
+ | 10 ** 2 | 0.00004321602870004426 | 0.00005185432299986132 | 
+ | 10 ** 3 | 0.00004952814159987611 | 0.00005675383920024615 | 
+ | 10 ** 4 | 0.00007920588500201119 | 0.00008350405899909674 | 
+ | 10 ** 5 | 0.00037602675800008003 | 0.00039026842300154388 | 
+ | 10 ** 6 | 0.00343111220001446771 | 0.00372708013001101781 | 
+ | 10 ** 7 | 0.03398789710008713605 | 0.03601436539975111373 | 
+ | 10 ** 8 | 0.35793153200211236253 | 0.35189221399923553690 | 
+
+
 Benchmarking function:  pandas_prod
 
 	Testing with a dataframe of size:  100
@@ -231,6 +242,7 @@ Benchmarking function:  pandas_prod
 	Result (seconds):  0.03563231970001652649
 	Testing with a dataframe of size:  100000000
 	Result (seconds):  0.37846179100051813293
+
 Benchmarking function:  numpy_prod
 
 	Testing with a dataframe of size:  100
