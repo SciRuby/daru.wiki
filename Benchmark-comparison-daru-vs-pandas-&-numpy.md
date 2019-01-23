@@ -1,5 +1,6 @@
 
-DataFrame size = (10**n , 2). Means 2 columns and 10**n rows , where n is 2,3,4,5, 6, 7, 8
+DataFrame size = (10 ** n , 2). Means 2 columns and 10 ** n rows , where n is 2,3,4,5, 6, 7, 8
+
 ## Pandas and Numpy - mean of the one Pandas
 
 Benchmarking function:  pandas_mean
