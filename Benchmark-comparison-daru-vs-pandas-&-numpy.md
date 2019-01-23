@@ -177,3 +177,39 @@ Benchmarking function:  numpy_unique
 	Result (seconds):  0.90400296050001993642
 	Testing with a dataframe of size:  100000000
 	Result (seconds):  10.34286806900036026491
+
+## Pandas and Numpy - Sort elements of the one column 
+
+Benchmarking function:  numpy_sort
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00000912697550002122
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00003445678490006685
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00050352683799974329
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00610998137699971227
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.07806133034000595217
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.89660990390002548445
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  10.22523978899971552892
+Benchmarking function:  pandas_sort
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00022274660969997059
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00028801353039998505
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00093503032399985385
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00960024423100003417
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.14475218630000200037
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  2.70540260359994144679
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  43.03127763799966487568
+
