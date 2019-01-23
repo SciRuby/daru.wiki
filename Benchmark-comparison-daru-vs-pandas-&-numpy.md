@@ -4,7 +4,7 @@ DataFrame size = (10 ** n , 2). Means 2 columns and 10 ** n rows , where n is 2,
 
 ## daru Benchmark 
 
-Real times for vector size [10**2, 10**3,10**4,10**5,10**6] 
+Real times for vector size [10 ** 2, 10 ** 3 , 10 ** 4, 10 ** 5, 10 ** 6] 
 
 Method on DataFrame Vector (Vector access and apply method): **MEAN**
 
