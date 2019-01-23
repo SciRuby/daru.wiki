@@ -107,3 +107,37 @@ Benchmarking function:  numpy_prod
 	Result (seconds):  0.35792863000006036600
 
 
+## Pandas and Numpy - Sum of the one column elements
+
+Benchmarking function:  pandas_sum
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00005561769920004735
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00005946561629998541
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00009354037799948855
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00040350849599963114
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.00499632787000336975
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.05969556259997262082
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  0.71097542200004681945
+Benchmarking function:  numpy_sum
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00006173165039999731
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00006634956489997421
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00010499926699958451
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00038439752700014651
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.00517789042000004005
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.07420776259996272883
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  0.64270900600004099434
