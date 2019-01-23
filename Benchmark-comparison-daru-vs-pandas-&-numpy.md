@@ -141,3 +141,39 @@ Benchmarking function:  numpy_sum
 	Result (seconds):  0.07420776259996272883
 	Testing with a dataframe of size:  100000000
 	Result (seconds):  0.64270900600004099434
+
+## Pandas and Numpy - Unique elements in the one column 
+
+Benchmarking function:  pandas_unique
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00003485789000005752
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00004646338229995308
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00013272955199954595
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00180719400100042547
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.02744935295999311950
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.36727430050004838957
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  7.76852580100057821255
+
+Benchmarking function:  numpy_unique
+
+	Testing with a dataframe of size:  100
+	Result (seconds):  0.00001490040839998983
+	Testing with a dataframe of size:  1000
+	Result (seconds):  0.00004483109719994900
+	Testing with a dataframe of size:  10000
+	Result (seconds):  0.00057470103799914794
+	Testing with a dataframe of size:  100000
+	Result (seconds):  0.00743517332999999760
+	Testing with a dataframe of size:  1000000
+	Result (seconds):  0.07924894640999809170
+	Testing with a dataframe of size:  10000000
+	Result (seconds):  0.90400296050001993642
+	Testing with a dataframe of size:  100000000
+	Result (seconds):  10.34286806900036026491
