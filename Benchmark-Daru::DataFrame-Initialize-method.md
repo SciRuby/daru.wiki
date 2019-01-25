@@ -1,11 +1,10 @@
-Using PR https://github.com/SciRuby/daru/pull/484 
+Using PR https://github.com/SciRuby/daru/pull/484 and
 
 Running : 
 
 `$ ruby benchmarks/statistics/benchmark_dataframe_creation.rb`
 
-Using `benchmark-ips` : 
-
+command, we can see which data formate is fast for initiazing `Daru::DataFrame`
 
 ```
 DataFrame of size : 10 ** 2 
