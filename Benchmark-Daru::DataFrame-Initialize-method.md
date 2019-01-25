@@ -4,7 +4,7 @@ Running :
 
 `$ ruby benchmarks/statistics/benchmark_dataframe_creation.rb`
 
-command, we can see which data formate is fast for initiazing `Daru::DataFrame`
+command, we can see which data format is fast for initiazing `Daru::DataFrame`
 
 ```
 DataFrame of size : 10 ** 2 
