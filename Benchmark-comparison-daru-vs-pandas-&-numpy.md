@@ -1,6 +1,11 @@
 
 DataFrame size = (10 ** n , 2). Means 2 columns and 10 ** n rows , where n is 2,3,4,5, 6, 7, 8
 
+NOTE : 
+
+- [Benchmark-Daru::DataFrame-Initialize-method](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method)
+
+
 ## Comparison
 
 Comparing with Pandas and NumPy
