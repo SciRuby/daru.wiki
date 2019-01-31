@@ -1,7 +1,9 @@
 Using PR https://github.com/SciRuby/daru/pull/484 and [commit](https://github.com/SciRuby/daru/pull/484/commits/613e6620ff8cad183700853d27d3a1cef8e3cb02) 
 
-Number of Rows = 2
+Number of Rows = 2,
+
 Number of Columns = 10 ** n (where n = 2,3,4,5)
+
 
 Running : 
 
@@ -86,3 +88,5 @@ Using Hash of Vector:        6.3 i/s - 3.29x  slower
 Using list of Vector:        0.3 i/s - 59.52x  slower
 
 ```
+
+For large number of rows see this [wiki](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method---Number-of-rows-=-10-**-n)
