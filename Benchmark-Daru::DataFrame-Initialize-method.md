@@ -1,4 +1,7 @@
-Using PR https://github.com/SciRuby/daru/pull/484 and
+Using PR https://github.com/SciRuby/daru/pull/484 .
+
+Number of Rows = 2
+Number of Columns = 10 ** n (where n = 2,3,4,5)
 
 Running : 
 
