@@ -7,6 +7,8 @@ NOTE :
 
 - [Benchmark-Daru::DataFrame-Initialize-method Rows = 10**n, colmn = 2](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method---Number-of-rows-=-10-**-n)
 
+- [benchmark - Daru::Vector Initialize method](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::Vector-Initialize-method)
+
 
 ## Comparison
 
