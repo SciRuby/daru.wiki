@@ -3,7 +3,9 @@ DataFrame size = (10 ** n , 2). Means 2 columns and 10 ** n rows , where n is 2,
 
 NOTE : 
 
-- [Benchmark-Daru::DataFrame-Initialize-method](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method)
+- [Benchmark-Daru::DataFrame-Initialize-method Rows = 2, colmn = 10**n](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method)
+
+- [Benchmark-Daru::DataFrame-Initialize-method Rows = 10**n, colmn = 2](https://github.com/SciRuby/daru/wiki/Benchmark-Daru::DataFrame-Initialize-method---Number-of-rows-=-10-**-n)
 
 
 ## Comparison
