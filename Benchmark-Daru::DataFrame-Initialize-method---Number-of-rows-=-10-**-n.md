@@ -1,6 +1,7 @@
-Using PR https://github.com/SciRuby/daru/pull/484 .
+Using PR https://github.com/SciRuby/daru/pull/484 and [commit](https://github.com/SciRuby/daru/pull/484/commits/a07893ab54a662194b8e92c85c78fc13118b382c)
 
-Number of Rows = 2 Number of Columns = 10 ** n (where n = 2,3,4,5)
+ Number of rows = 10 ** n (where n = 2,3,4,5)
+Number of colmn = 2
 
 ```
 $ ruby benchmarks/statistics/benchmark_dataframe_creation.rb
