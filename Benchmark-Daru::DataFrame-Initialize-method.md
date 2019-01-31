@@ -1,4 +1,4 @@
-Using PR https://github.com/SciRuby/daru/pull/484 .
+Using PR https://github.com/SciRuby/daru/pull/484 and [commit](https://github.com/SciRuby/daru/pull/484/commits/613e6620ff8cad183700853d27d3a1cef8e3cb02) 
 
 Number of Rows = 2
 Number of Columns = 10 ** n (where n = 2,3,4,5)
